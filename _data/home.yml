@@ -104,7 +104,7 @@ publications:
     authors_html: "Hai Liu, <strong>Cheng Zhang<sup>†</sup></strong>, Bochen Xie, Tingting Liu, Qingsong Xu, You-Fu Li<sup>†</sup>"
 
 internship:
-  - title_html: "Lingxi Lab, HiSilicon Semiconductor Business Department, Huawei"
+  - title_html: '<a href="https://linxlab-research.com/">Lingxi Lab</a>, HiSilicon Semiconductor Business Department, Huawei'
     logo: "/images/huawei.png"
     logo_alt: "Huawei logo"
     subtitle_html: "Research Intern"
@@ -113,7 +113,7 @@ internship:
       - '<strong>Project:</strong> Implicit spatial reasoning for autonomous-driving VLA based on Qwen3-VL.'
 
 research_experience:
-  - title_html: "VLRLab, Huazhong University of Science and Technology, Wuhan"
+  - title_html: '<a href="https://vlrlab.com/en/">VLRLab</a>, Huazhong University of Science and Technology, Wuhan'
     logo: "/images/vlr.webp"
     logo_alt: "VLRLab logo"
     logo_width: 100
@@ -124,7 +124,7 @@ research_experience:
     details:
       - '<strong>Advisor:</strong> <a href="https://scholar.google.com/citations?user=UeltiQ4AAAAJ&hl=en">Xiang Bai</a>'
       - "<strong>Research Topics:</strong> 3D Multimodal Large Language Models, Embodied AI"
-  - title_html: "National Engineering Research Center for E-Learning, Central China Normal University, Wuhan"
+  - title_html: '<a href="https://ebd.ccnu.edu.cn/info/1251/6481.htm">National Engineering Research Center for E-Learning</a>, Central China Normal University, Wuhan'
     logo: "/images/national.png"
     logo_alt: "National Engineering Research Center logo"
     logo_width: 435
@@ -137,6 +137,9 @@ research_experience:
       - "<strong>Research Topics:</strong> Head Pose Estimation, Fine-grained Image Classification, Facial Expression Recognition"
 
 honors:
+  - title_html: "Graduate Academic First-Class Scholarship, 10,000RMB"
+    subtitle_html: "Huazhong University of Science and Technology"
+    date: "Oct 2026"
   - title_html: "Graduate Academic First-Class Scholarship, 10,000RMB"
     subtitle_html: "Huazhong University of Science and Technology"
     date: "Oct 2024"
@@ -172,7 +175,8 @@ education:
     logo_alt: "Huazhong University of Science and Technology logo"
     logo_width: 1024
     logo_height: 791
-    subtitle_html: "Graduate Student, Pursuing Master’s degree in Software Engineering"
+    subtitle_html: "School of Software Engineering"
+    body_html: "Graduate Student, Pursuing Master’s degree in Software Engineering"
     date: "Sep 2024 - Current"
     details:
       - '<strong>Supervised by Prof.</strong> <a href="https://scholar.google.com/citations?user=UeltiQ4AAAAJ&hl=en">Xiang Bai</a>'
@@ -181,7 +185,8 @@ education:
     logo_alt: "Central China Normal University logo"
     logo_width: 1024
     logo_height: 1024
-    subtitle_html: "Bachelor of Engineering in Artificial Intelligence"
+    subtitle_html: "Faculty of Artificial Intelligence in Education"
+    body_html: "Bachelor of Engineering in Artificial Intelligence"
     date: "Jun 2024"
     details:
       - '<strong>Supervised by Prof.</strong> <a href="https://scholar.google.com/citations?user=Tjw7zHEAAAAJ&hl=en">Hai Liu</a>'

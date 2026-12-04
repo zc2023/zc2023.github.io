@@ -11,7 +11,7 @@ redirect_from:
 
 
 
-I'm a third-year master's student at Huazhong University of Science and Technology, under the supervision of Prof. [Xiang Bai](https://scholar.google.com/citations?user=UeltiQ4AAAAJ&hl=en) ([IEEE Fellow](https://mp.weixin.qq.com/s/U9_vbKV15dzJyxy5S72Q8A)). I work closely with [Dingkang Liang](https://dk-liang.github.io/) at HUST VLRLab. Previously, I was advised by Prof. [Hai Liu](https://scholar.google.com/citations?user=Tjw7zHEAAAAJ&hl=en) at Central China Normal University.
+I'm a third-year master's student at Huazhong University of Science and Technology, under the supervision of Prof. [Xiang Bai](https://scholar.google.com/citations?user=UeltiQ4AAAAJ&hl=en) ([IEEE Fellow](https://mp.weixin.qq.com/s/U9_vbKV15dzJyxy5S72Q8A)) and Prof. [Dingkang Liang](https://dk-liang.github.io/) at HUST [VLRLab](https://vlrlab.com/en/). Previously, I was advised by Prof. [Hai Liu](https://scholar.google.com/citations?user=Tjw7zHEAAAAJ&hl=en) at Central China Normal University. Since May 2026, I have been a research intern at Huawei's [Lingxi Lab](https://linxlab-research.com/) under the supervision of [Xuanyang Xi](https://www.researchgate.net/profile/Xuanyang-Xi) and [Di Xu](https://openreview.net/profile?id=~Di_Xu9).
 
 My research interests include spatial intelligence, multimodal large language models (MLLMs), embodied AI, and 3D vision.
 
